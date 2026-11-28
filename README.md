@@ -18,10 +18,10 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 48 commits in the last year, last push yesterday
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 46 commits in the last year, last push yesterday
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 48 commits in the last year, last push 2 days ago
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 46 commits in the last year, last push 2 days ago
 - 🔨 [**Donewithit**](https://github.com/hammadiqbal6/Donewithit) · JavaScript: 22 commits in the last year, last push 1 mo ago
-- 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 21 days ago
+- 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 22 days ago
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [Sitemap completeness gate + quote-estimate SEO](https://github.com/hammadiqbal6/business-document-generators/pull/58) · `business-document-generators` · yesterday
-- ✅ [Sitemap coverage gate + concrete slab cost SEO](https://github.com/hammadiqbal6/home-garden-calculators/pull/57) · `home-garden-calculators` · yesterday
-- ✅ [SEO fixes: slab cost, concrete, lumber, brick mortar, mulch](https://github.com/hammadiqbal6/home-garden-calculators/pull/56) · `home-garden-calculators` · yesterday
-- ✅ [Serve /404/ HTML body with HTTP 404 from Worker](https://github.com/hammadiqbal6/home-garden-calculators/pull/55) · `home-garden-calculators` · yesterday
-- ✅ [Allow cross-origin iframes for /embed/* widgets only](https://github.com/hammadiqbal6/home-garden-calculators/pull/54) · `home-garden-calculators` · yesterday
+- ✅ [Sitemap completeness gate + quote-estimate SEO](https://github.com/hammadiqbal6/business-document-generators/pull/58) · `business-document-generators` · 2 days ago
+- ✅ [Sitemap coverage gate + concrete slab cost SEO](https://github.com/hammadiqbal6/home-garden-calculators/pull/57) · `home-garden-calculators` · 2 days ago
+- ✅ [SEO fixes: slab cost, concrete, lumber, brick mortar, mulch](https://github.com/hammadiqbal6/home-garden-calculators/pull/56) · `home-garden-calculators` · 2 days ago
+- ✅ [Serve /404/ HTML body with HTTP 404 from Worker](https://github.com/hammadiqbal6/home-garden-calculators/pull/55) · `home-garden-calculators` · 2 days ago
+- ✅ [Allow cross-origin iframes for /embed/* widgets only](https://github.com/hammadiqbal6/home-garden-calculators/pull/54) · `home-garden-calculators` · 2 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
