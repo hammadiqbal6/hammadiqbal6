@@ -18,8 +18,8 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 48 commits in the last year, last push 2 days ago
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 46 commits in the last year, last push 2 days ago
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 54 commits in the last year, last push today
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 49 commits in the last year, last push today
 - 🔨 [**Donewithit**](https://github.com/hammadiqbal6/Donewithit) · JavaScript: 22 commits in the last year, last push 1 mo ago
 - 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 22 days ago
 <!--END_NOW-->
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [Sitemap completeness gate + quote-estimate SEO](https://github.com/hammadiqbal6/business-document-generators/pull/58) · `business-document-generators` · 2 days ago
-- ✅ [Sitemap coverage gate + concrete slab cost SEO](https://github.com/hammadiqbal6/home-garden-calculators/pull/57) · `home-garden-calculators` · 2 days ago
-- ✅ [SEO fixes: slab cost, concrete, lumber, brick mortar, mulch](https://github.com/hammadiqbal6/home-garden-calculators/pull/56) · `home-garden-calculators` · 2 days ago
-- ✅ [Serve /404/ HTML body with HTTP 404 from Worker](https://github.com/hammadiqbal6/home-garden-calculators/pull/55) · `home-garden-calculators` · 2 days ago
-- ✅ [Allow cross-origin iframes for /embed/* widgets only](https://github.com/hammadiqbal6/home-garden-calculators/pull/54) · `home-garden-calculators` · 2 days ago
+- ✅ [fix(adsense): commit static ads.txt (stop env-generated seller line)](https://github.com/hammadiqbal6/home-garden-calculators/pull/60) · `home-garden-calculators` · today
+- ✅ [Fix AdSense ads.txt: commit static public/ads.txt](https://github.com/hammadiqbal6/business-document-generators/pull/62) · `business-document-generators` · today
+- ✅ [Original study: how concrete, gravel &amp; mulch calculators disagree](https://github.com/hammadiqbal6/home-garden-calculators/pull/59) · `home-garden-calculators` · today
+- ✅ [Correct study pricing from Nov 29 2026 re-verification](https://github.com/hammadiqbal6/business-document-generators/pull/61) · `business-document-generators` · today
+- ✅ [Add free invoice/contract tools cost study (2026)](https://github.com/hammadiqbal6/business-document-generators/pull/60) · `business-document-generators` · today
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
