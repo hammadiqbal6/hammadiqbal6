@@ -18,10 +18,10 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push 2 days ago
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push 2 days ago
-- 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 29 days ago
-- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push 5 days ago
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push yesterday
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push yesterday
+- 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 1 mo ago
+- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push 6 days ago
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [fix(seo): GSC indexing, Google policy guardrails, hide policy-risk to…](https://github.com/hammadiqbal6/business-document-generators/pull/63) · `business-document-generators` · 2 days ago
-- ✅ [fix(seo): GSC indexing, Google policy guardrails, AI search](https://github.com/hammadiqbal6/home-garden-calculators/pull/61) · `home-garden-calculators` · 2 days ago
-- ✅ [fix(adsense): commit static ads.txt (stop env-generated seller line)](https://github.com/hammadiqbal6/home-garden-calculators/pull/60) · `home-garden-calculators` · 7 days ago
-- ✅ [Fix AdSense ads.txt: commit static public/ads.txt](https://github.com/hammadiqbal6/business-document-generators/pull/62) · `business-document-generators` · 7 days ago
-- ✅ [Original study: how concrete, gravel &amp; mulch calculators disagree](https://github.com/hammadiqbal6/home-garden-calculators/pull/59) · `home-garden-calculators` · 7 days ago
+- ✅ [fix(seo): GSC indexing, Google policy guardrails, hide policy-risk to…](https://github.com/hammadiqbal6/business-document-generators/pull/63) · `business-document-generators` · 3 days ago
+- ✅ [fix(seo): GSC indexing, Google policy guardrails, AI search](https://github.com/hammadiqbal6/home-garden-calculators/pull/61) · `home-garden-calculators` · 3 days ago
+- ✅ [fix(adsense): commit static ads.txt (stop env-generated seller line)](https://github.com/hammadiqbal6/home-garden-calculators/pull/60) · `home-garden-calculators` · 8 days ago
+- ✅ [Fix AdSense ads.txt: commit static public/ads.txt](https://github.com/hammadiqbal6/business-document-generators/pull/62) · `business-document-generators` · 8 days ago
+- ✅ [Original study: how concrete, gravel &amp; mulch calculators disagree](https://github.com/hammadiqbal6/home-garden-calculators/pull/59) · `home-garden-calculators` · 8 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
