@@ -21,7 +21,7 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 - 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push 2 days ago
 - 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push 2 days ago
 - 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 1 mo ago
-- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push 7 days ago
+- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push today
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
