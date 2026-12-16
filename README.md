@@ -18,10 +18,10 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push yesterday
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push yesterday
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push 2 days ago
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push 2 days ago
 - 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 1 mo ago
-- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push today
+- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push yesterday
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [chore: refresh Directree verification meta token](https://github.com/hammadiqbal6/business-document-generators/pull/67) · `business-document-generators` · yesterday
-- ✅ [chore: Directree ownership verification meta](https://github.com/hammadiqbal6/business-document-generators/pull/66) · `business-document-generators` · yesterday
-- ✅ [fix(seo): GSC Page indexing fixes, Fazier PotD, Directree verify](https://github.com/hammadiqbal6/home-garden-calculators/pull/63) · `home-garden-calculators` · yesterday
-- ✅ [fix(seo): GSC Page indexing cleanup (404 → 301, redirects, noindex)](https://github.com/hammadiqbal6/business-document-generators/pull/65) · `business-document-generators` · yesterday
-- ✅ [fix(seo): GSC growth — CTR, near-page-1 content, new tools, schema](https://github.com/hammadiqbal6/home-garden-calculators/pull/62) · `home-garden-calculators` · 6 days ago
+- ✅ [chore: refresh Directree verification meta token](https://github.com/hammadiqbal6/business-document-generators/pull/67) · `business-document-generators` · 2 days ago
+- ✅ [chore: Directree ownership verification meta](https://github.com/hammadiqbal6/business-document-generators/pull/66) · `business-document-generators` · 2 days ago
+- ✅ [fix(seo): GSC Page indexing fixes, Fazier PotD, Directree verify](https://github.com/hammadiqbal6/home-garden-calculators/pull/63) · `home-garden-calculators` · 2 days ago
+- ✅ [fix(seo): GSC Page indexing cleanup (404 → 301, redirects, noindex)](https://github.com/hammadiqbal6/business-document-generators/pull/65) · `business-document-generators` · 2 days ago
+- ✅ [fix(seo): GSC growth — CTR, near-page-1 content, new tools, schema](https://github.com/hammadiqbal6/home-garden-calculators/pull/62) · `home-garden-calculators` · 7 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
