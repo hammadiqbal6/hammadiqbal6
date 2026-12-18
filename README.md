@@ -18,8 +18,8 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 55 commits in the last year, last push 4 days ago
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 50 commits in the last year, last push 4 days ago
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 56 commits in the last year, last push today
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 51 commits in the last year, last push today
 - 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 1 mo ago
 - 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push 3 days ago
 <!--END_NOW-->
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
+- ✅ [fix(seo): clear GSC Page with redirect chains (single-hop absolute)](https://github.com/hammadiqbal6/business-document-generators/pull/68) · `business-document-generators` · today
+- ✅ [fix(seo): GSC redirect/noindex “fixes failed” + dead Calculator.net s…](https://github.com/hammadiqbal6/home-garden-calculators/pull/64) · `home-garden-calculators` · today
 - ✅ [chore: refresh Directree verification meta token](https://github.com/hammadiqbal6/business-document-generators/pull/67) · `business-document-generators` · 4 days ago
 - ✅ [chore: Directree ownership verification meta](https://github.com/hammadiqbal6/business-document-generators/pull/66) · `business-document-generators` · 4 days ago
 - ✅ [fix(seo): GSC Page indexing fixes, Fazier PotD, Directree verify](https://github.com/hammadiqbal6/home-garden-calculators/pull/63) · `home-garden-calculators` · 4 days ago
-- ✅ [fix(seo): GSC Page indexing cleanup (404 → 301, redirects, noindex)](https://github.com/hammadiqbal6/business-document-generators/pull/65) · `business-document-generators` · 4 days ago
-- ✅ [fix(seo): GSC growth — CTR, near-page-1 content, new tools, schema](https://github.com/hammadiqbal6/home-garden-calculators/pull/62) · `home-garden-calculators` · 9 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
