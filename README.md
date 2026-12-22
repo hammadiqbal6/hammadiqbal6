@@ -18,10 +18,10 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 57 commits in the last year, last push 3 days ago
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 52 commits in the last year, last push 3 days ago
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 57 commits in the last year, last push 4 days ago
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 52 commits in the last year, last push 4 days ago
 - 🔨 [**fiber-arts-calculators**](https://github.com/hammadiqbal6/fiber-arts-calculators) · TypeScript: 16 commits in the last year, last push 1 mo ago
-- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push 6 days ago
+- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push today
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -93,11 +93,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [SEO/UX long-tail expansion: full leads, auto-mount editor, AdSense ga…](https://github.com/hammadiqbal6/business-document-generators/pull/69) · `business-document-generators` · 3 days ago
-- ✅ [feat(seo): AdSense off by default, striking-distance upgrades, 8 long…](https://github.com/hammadiqbal6/home-garden-calculators/pull/65) · `home-garden-calculators` · 3 days ago
-- ✅ [fix(seo): clear GSC Page with redirect chains (single-hop absolute)](https://github.com/hammadiqbal6/business-document-generators/pull/68) · `business-document-generators` · 3 days ago
-- ✅ [fix(seo): GSC redirect/noindex “fixes failed” + dead Calculator.net s…](https://github.com/hammadiqbal6/home-garden-calculators/pull/64) · `home-garden-calculators` · 3 days ago
-- ✅ [chore: refresh Directree verification meta token](https://github.com/hammadiqbal6/business-document-generators/pull/67) · `business-document-generators` · 7 days ago
+- ✅ [SEO/UX long-tail expansion: full leads, auto-mount editor, AdSense ga…](https://github.com/hammadiqbal6/business-document-generators/pull/69) · `business-document-generators` · 4 days ago
+- ✅ [feat(seo): AdSense off by default, striking-distance upgrades, 8 long…](https://github.com/hammadiqbal6/home-garden-calculators/pull/65) · `home-garden-calculators` · 4 days ago
+- ✅ [fix(seo): clear GSC Page with redirect chains (single-hop absolute)](https://github.com/hammadiqbal6/business-document-generators/pull/68) · `business-document-generators` · 4 days ago
+- ✅ [fix(seo): GSC redirect/noindex “fixes failed” + dead Calculator.net s…](https://github.com/hammadiqbal6/home-garden-calculators/pull/64) · `home-garden-calculators` · 4 days ago
+- ✅ [chore: refresh Directree verification meta token](https://github.com/hammadiqbal6/business-document-generators/pull/67) · `business-document-generators` · 8 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
