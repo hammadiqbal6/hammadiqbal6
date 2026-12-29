@@ -18,9 +18,9 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/now.svg" height="46" alt="Now building" />
 
 <!--START_NOW-->
-- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 57 commits in the last year, last push yesterday
-- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 52 commits in the last year, last push yesterday
-- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push today
+- 🔨 [**business-document-generators**](https://github.com/hammadiqbal6/business-document-generators) · HTML: 57 commits in the last year, last push 2 days ago
+- 🔨 [**home-garden-calculators**](https://github.com/hammadiqbal6/home-garden-calculators) · TypeScript: 52 commits in the last year, last push 2 days ago
+- 🔨 [**payment-fee-calculators**](https://github.com/hammadiqbal6/payment-fee-calculators) · Python: 15 commits in the last year, last push yesterday
 <!--END_NOW-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -92,11 +92,11 @@ I'm a **full-stack developer** who builds business software end to end: **Larave
 <img src="./assets/sections/shipped.svg" height="46" alt="Recently shipped" />
 
 <!--START_SHIPPED-->
-- ✅ [Salt brine calculator, opt-in consent/CSP, SEO consolidations, direct…](https://github.com/hammadiqbal6/home-garden-calculators/pull/66) · `home-garden-calculators` · yesterday
-- ✅ [Privacy opt-in consent, CSP/a11y, homepage badges, and long-tail inde…](https://github.com/hammadiqbal6/business-document-generators/pull/70) · `business-document-generators` · yesterday
-- ✅ [SEO/UX long-tail expansion: full leads, auto-mount editor, AdSense ga…](https://github.com/hammadiqbal6/business-document-generators/pull/69) · `business-document-generators` · 11 days ago
-- ✅ [feat(seo): AdSense off by default, striking-distance upgrades, 8 long…](https://github.com/hammadiqbal6/home-garden-calculators/pull/65) · `home-garden-calculators` · 11 days ago
-- ✅ [fix(seo): clear GSC Page with redirect chains (single-hop absolute)](https://github.com/hammadiqbal6/business-document-generators/pull/68) · `business-document-generators` · 11 days ago
+- ✅ [Salt brine calculator, opt-in consent/CSP, SEO consolidations, direct…](https://github.com/hammadiqbal6/home-garden-calculators/pull/66) · `home-garden-calculators` · 2 days ago
+- ✅ [Privacy opt-in consent, CSP/a11y, homepage badges, and long-tail inde…](https://github.com/hammadiqbal6/business-document-generators/pull/70) · `business-document-generators` · 2 days ago
+- ✅ [SEO/UX long-tail expansion: full leads, auto-mount editor, AdSense ga…](https://github.com/hammadiqbal6/business-document-generators/pull/69) · `business-document-generators` · 12 days ago
+- ✅ [feat(seo): AdSense off by default, striking-distance upgrades, 8 long…](https://github.com/hammadiqbal6/home-garden-calculators/pull/65) · `home-garden-calculators` · 12 days ago
+- ✅ [fix(seo): clear GSC Page with redirect chains (single-hop absolute)](https://github.com/hammadiqbal6/business-document-generators/pull/68) · `business-document-generators` · 12 days ago
 <!--END_SHIPPED-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
